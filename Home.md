@@ -1,7 +1,24 @@
 # Wiki OxfordHack
 
-## Collaboration tools
+## Software
 
-## Relevant links
+### Core functionality
+
+- voice to text
+- pass to search engine
+- return articles
+
+### Key technologies
+
+- APIs
+- web server
+
+(8c0e4ae11b6e4811b8145095ea4b3eef)
+
+## Organisation
+
+### Collaboration tools
+
+### Relevant links
 - [Speech recognition using Javscript API and Google](https://www.labnol.org/software/add-speech-recognition-to-website/19989/)
 - [Getting raw microphone input, for use with Microsoft API](https://henri.io/posts/streaming-microphone-input-with-flask.html)
