@@ -13,7 +13,7 @@
 - Microsoft Speech to Text API
 - Google Scholar API
 - Mendeley API
-- Back-end: jQuery and Flask, Node, Python, 
+- Back-end: jQuery and Flask, Node, Python, socketio
 - Front-end: Javascript, HTML, CSS
 
 (8c0e4ae11b6e4811b8145095ea4b3eef)
