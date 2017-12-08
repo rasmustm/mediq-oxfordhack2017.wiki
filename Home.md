@@ -16,8 +16,6 @@
 - Back-end: jQuery and Flask, Node, Python, socketio
 - Front-end: Javascript, HTML, CSS
 
-(8c0e4ae11b6e4811b8145095ea4b3eef)
-
 ## Organisation
 
 ### Collaboration tools
